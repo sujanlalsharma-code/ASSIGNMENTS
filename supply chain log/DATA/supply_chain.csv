@@ -1,0 +1,6 @@
+route,vehicle_type,fuel_cost,distance_km,carbon_emission,delivery_status
+Chennai-Mumbai,Truck,20000,1300,500,On-Time
+Delhi-Bangalore,Van,18000,2150,650,Delayed
+Mumbai-Delhi,Truck,22000,1400,550,On-Time
+Chennai-Delhi,Mini Truck,15000,2200,700,Delayed
+Bangalore-Mumbai,Truck,21000,980,480,On-Time
